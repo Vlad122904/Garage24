@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Бронювання — Гараж 24</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">Гараж <span>24</span></div>
+      <div class="nav-links">
+        <a href="index.html">Головна</a>
+        <a href="booking.html" class="active">Бронювання</a>
+        <a href="kabinet.html">Особистий кабінет</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="booking-page">
+    <h1>Забронювати обладнання</h1>
+    <form id="bookingForm">
+      <label>Оберіть послугу</label>
+      <select id="service">
+        <option>2-точковий підйомник — 450 грн/год</option>
+        <option>4-точковий підйомник — 650 грн/год</option>
+        <option>Професійний набір інструментів — 300 грн/год</option>
+      </select>
+      <label>Дата і час</label>
+      <input type="datetime-local" id="datetime" required>
+      <label>Кількість годин</label>
+      <input type="number" id="hours" min="1" value="2" required>
+      <button type="submit" class="cta-btn">Підтвердити бронювання</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Андреєнко Владислав. Усі права захищені.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Гараж 24 — Оренда підйомників та інструментів</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: 'Segoe UI', system-ui, sans-serif; background: #f8f5f0; color: #1f1f1f; }
+    header { background: #1a1a1a; color: white; padding: 1.2rem 5%; position: sticky; top: 0; z-index: 100; }
+    nav { max-width: 1280px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-size: 2rem; font-weight: 800; }
+    .logo span { color: #9fdfa0; }
+    .nav-links a { color: white; text-decoration: none; margin-left: 2.5rem; font-weight: 500; }
+    .nav-links a.active, .nav-links a:hover { color: #9fdfa0; }
+    .hero { text-align: center; padding: 160px 20px 100px; background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url('https://picsum.photos/id/1015/2000/1200') center/cover; color: white; }
+    .hero h1 { font-size: 3.4rem; margin-bottom: 1rem; }
+    .hero p { font-size: 1.5rem; margin-bottom: 2.5rem; }
+    .cta-btn { background: #9fdfa0; color: #1a1a1a; padding: 18px 48px; font-size: 1.25rem; font-weight: 700; border: none; border-radius: 50px; cursor: pointer; transition: 0.3s; }
+    .cta-btn:hover { background: #b8e8b9; transform: translateY(-4px); }
+    .advantages { padding: 100px 5%; max-width: 1280px; margin: 0 auto; text-align: center; }
+    .advantages h2 { font-size: 2.8rem; margin-bottom: 3rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+    .card { background: white; padding: 2.5rem; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); font-size: 1.3rem; transition: 0.3s; }
+    .card:hover { transform: translateY(-12px); }
+    footer { text-align: center; padding: 50px 20px; background: #1a1a1a; color: #888; margin-top: 80px; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">Гараж <span>24</span></div>
+      <div class="nav-links">
+        <a href="index.html" class="active">Головна</a>
+        <a href="booking.html">Бронювання</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Професійний ремонт авто<br>в твоєму гаражі</h1>
+    <p>Орендуй підйомник, інструменти та обладнання на будь-який час</p>
+    <a href="booking.html" class="cta-btn">Забронювати зараз</a>
+  </section>
+
+  <section class="advantages">
+    <h2>Чому Гараж 24</h2>
+    <div class="grid">
+      <div class="card">🚀 Швидке бронювання за 2 хвилини</div>
+      <div class="card">🛠 Сучасне професійне обладнання</div>
+      <div class="card">💰 Економія до 70% порівняно з СТО</div>
+      <div class="card">🕒 Доступ 24/7</div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Андреєнко Владислав. Усі права захищені.</p>
+    <p>Розробник сайту — Андреєнко Владислав</p>
+  </footer>
+
+  <script>
+    // Simple script for booking if needed
+  </script>
+</body>
+</html>
